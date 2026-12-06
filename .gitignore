@@ -1,0 +1,22 @@
+# secrets
+.env
+*.pem
+
+# data and indexes (large, distributed separately)
+*.db
+*.db.zip
+db_chunks/
+chroma_db*/
+bm25_db/
+raw/
+preprocessed/
+chunks/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os / logs
+.DS_Store
+*.log

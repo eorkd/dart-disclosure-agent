@@ -1,0 +1,21 @@
+# =================================================================
+# 미래에셋 AI Festival - DART 공시 AI Agent 배포 필수 의존성 패키지
+# 설치 명령어: pip install -r requirements.txt
+# =================================================================
+
+# 1. 고성능 웹 API 서빙
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# 2. HTTP 통신 및 CLOVA Studio 연동
+requests>=2.31.0
+
+# 3. Dense Vector DB & 임베딩
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# 4. Sparse 형태소 분석 & 키워드 검색
+kiwipiepy>=0.17.0
+numpy>=1.24.0
